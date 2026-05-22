@@ -1,0 +1,2 @@
+# Lucratives
+Inspired with Thinking.
